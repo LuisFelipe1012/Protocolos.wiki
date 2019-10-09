@@ -1,4 +1,4 @@
-PROTOCOLOS:
+**PROTOCOLOS**
 
 FEDERICO GÓMEZ-FELIPE MARTÍNEZ
 
@@ -46,6 +46,7 @@ DIAGRAMA DE FLUJO ARDUINO ESCLAVO
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/SPI_SLAVE.JPG)
 
 REFERENCIAS:
+
 https://raspberrypi-aa.github.io/session3/spi.html
 
 https://oscarliang.com/raspberry-pi-arduino-connected-i2c/
