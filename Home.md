@@ -42,8 +42,8 @@ DIAGRAMA DE FLUJO ARDUINO ESCLAVO
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/SPI_SLAVE.JPG)
 
 REFERENCIAS:
-#https://raspberrypi-aa.github.io/session3/spi.html
-##https://oscarliang.com/raspberry-pi-arduino-connected-i2c/
+https://raspberrypi-aa.github.io/session3/spi.html
+https://oscarliang.com/raspberry-pi-arduino-connected-i2c/
 https://www.programoergosum.com/cursos-online/raspberry-pi/238-control-de-gpio-con-python-en-raspberry-pi/intermitente
 https://franciscomoya.gitbooks.io/taller-de-raspberry-pi/content/es/elems/spi.html
 https://circuitdigest.com/microcontroller-projects/arduino-spi-communication-tutorial
