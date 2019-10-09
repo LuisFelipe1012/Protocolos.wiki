@@ -21,7 +21,7 @@ DIAGRAMA DE BLOQUES DE LAS SOLUCIONES:
 
 
 PROYECTO ELABORADO CON I2C:
-
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/I2C_MASTER.PNG)
 
 
 
