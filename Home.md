@@ -1,5 +1,7 @@
 PROTOCOLOS:
 
+FEDERICO GÓMEZ-FELIPE MARTÍNEZ
+
 El objetivo del presente laboratorio es que el estudiante sea capaz de realizar una conexión entre la Raspberry Pi y un arduino para hacer un envío de datos implementando dos  protocolos de comunicacion, el I2C y el SPI.
 
 MATERIALES:
