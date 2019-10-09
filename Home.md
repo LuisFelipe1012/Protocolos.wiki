@@ -16,6 +16,10 @@ COMPARATIVO ENTRE I2C Y SPI:
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/tabla.PNG)
 
 
+DIAGRAMA DE BLOQUES DE LAS SOLUCIONES:
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/bloques.PNG)
+
+
 PROYECTO ELABORADO CON I2C:
 
 
