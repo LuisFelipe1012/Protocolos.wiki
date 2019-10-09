@@ -32,6 +32,8 @@ DIAGRAMA DE FLUJO ARDUINO ESCLAVO
 
 
 PROYECTO ELABORADO CON SPI:
+CONEXIÓN:
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/spi.jpg)
 
 
 
