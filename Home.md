@@ -21,6 +21,9 @@ DIAGRAMA DE BLOQUES DE LAS SOLUCIONES:
 
 
 PROYECTO ELABORADO CON I2C:
+CONEXIÓN:
+
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/12c.png)
 DIAGRAMA DE FLUJO RASPBERRY MAESTRO
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/I2C_MASTER.JPG)
 DIAGRAMA DE FLUJO ARDUINO ESCLAVO
