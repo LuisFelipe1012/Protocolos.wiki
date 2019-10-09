@@ -13,7 +13,7 @@ MATERIALES:
 
 COMPARATIVO ENTRE I2C Y SPI:
 
-
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/tabla.PNG)
 
 
 PROYECTO ELABORADO CON I2C:
