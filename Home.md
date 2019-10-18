@@ -63,35 +63,35 @@ CODIGOS:
 RASPBERRY
 
 `from flask import Flask,render_template,request,g
-#def webpage():
-#    app = Flask(__name__)
-#    print("Hello world")
-#    @app.route('/')
-#    def send():
-#       return temp
+  #def webpage():
+  #    app = Flask(__name__)
+  #    print("Hello world")
+  #    @app.route('/')
+ #    def send():
+  #       return temp
 
-#    if __name__ == '__main__':
-#        app.run(debug=True,host='192.168.4.1)
+  #    if __name__ == '__main__':
+  #        app.run(debug=True,host='192.168.4.1)
 
 
-# PROTOCOLO I2C
-import time
-import smbus
-import RPi.GPIO as GPIO
-import sqlite3
+  # PROTOCOLO I2C
+  import time
+  import smbus
+  import RPi.GPIO as GPIO
+  import sqlite3
 
-GPIO.setmode(GPIO.BCM)
-GPIO.setup(18,GPIO.IN,pull_up_down=GPIO.PUD_DOWN)
+  GPIO.setmode(GPIO.BCM)
+  GPIO.setup(18,GPIO.IN,pull_up_down=GPIO.PUD_DOWN)
 
-channel = 1 # CANAL 1
-from time import sleep
-address = 0x04 # ADRESS ARDUINO
-bus = smbus.SMBus(channel) # BUS DE DATOS
+  channel = 1 # CANAL 1
+  from time import sleep
+  address = 0x04 # ADRESS ARDUINO
+  bus = smbus.SMBus(channel) # BUS DE DATOS
 
-def connect_db():
+  def connect_db():
     return sqlite3.connect('algo.db')
 
-while(True):
+ while(True):
     conn=sqlite3.connect("algo.db")
     c=conn.cursor()
     temp=bus.read_byte(address) # OBTENER TEMPERATURA DEL ARDUINO
