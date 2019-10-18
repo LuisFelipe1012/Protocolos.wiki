@@ -2,7 +2,7 @@
 
 FEDERICO GÓMEZ-FELIPE MARTÍNEZ
 
-El objetivo del presente laboratorio es que el estudiante sea capaz de realizar una conexión entre la Raspberry Pi y un arduino para hacer un envío de datos implementando dos  protocolos de comunicacion, el I2C y el SPI.
+Se debe desarrollar un sistema de doble arquitectura haciendo uso de una Raspberry pi y un Arduino para un sistema de monitorización de temperatura, los datos serán tomados desde el Arduino haciendo uso del sensor DS18B20, se enviarán a la raspberry pi por medio del protocolo I2C donde serán almacenados en una base de datos haciendo uso de SQLite y visualizados en una interfaz.
 
 MATERIALES:
 
@@ -11,6 +11,7 @@ MATERIALES:
 * 1 LED
 * 1 pulsador
 * Cables de conexión
+* Sensor DS18B20
 
 
 COMPARATIVO ENTRE I2C Y SPI:
