@@ -46,7 +46,7 @@ PROYECTO ELABORADO CON I2C:
 
 CONEXIÓN:
 
-![](https://github.com/LuisFelipe1012/Protocolos/blob/master/12c.png)
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/diagramafinal.PNG)
 
 DIAGRAMA DE FLUJO RASPBERRY MAESTRO
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/I2C_MASTER.JPG)
