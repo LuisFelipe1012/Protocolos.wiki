@@ -31,12 +31,6 @@ Tiempo de captura inferior a 750ms
 Alimentación: 3.0V a 5.5V
 
 
-
-COMPARATIVO ENTRE I2C Y SPI:
-
-![](https://github.com/LuisFelipe1012/Protocolos/blob/master/tabla.PNG)
-
-
 DIAGRAMA DE BLOQUES DE LA SOLUCION:
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/bloquesfinal.PNG)
 
@@ -44,13 +38,6 @@ DIAGRAMA DE BLOQUES DE LA SOLUCION:
 CONEXIÓN:
 
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/diagramafinal.PNG)
-
-DIAGRAMA DE FLUJO RASPBERRY MAESTRO
-![](https://github.com/LuisFelipe1012/Protocolos/blob/master/I2C_MASTER.JPG)
-DIAGRAMA DE FLUJO ARDUINO ESCLAVO
-![](https://github.com/LuisFelipe1012/Protocolos/blob/master/I2C_SLAVE.JPG)
-
-PROYECTO ELABORADO CON SPI:
 
 
 REFERENCIAS:
