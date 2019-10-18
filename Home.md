@@ -37,12 +37,9 @@ COMPARATIVO ENTRE I2C Y SPI:
 ![](https://github.com/LuisFelipe1012/Protocolos/blob/master/tabla.PNG)
 
 
-DIAGRAMA DE BLOQUES DE LAS SOLUCIONES:
-![](https://github.com/LuisFelipe1012/Protocolos/blob/master/bloques.PNG)
+DIAGRAMA DE BLOQUES DE LA SOLUCION:
+![](https://github.com/LuisFelipe1012/Protocolos/blob/master/bloquesfinal.PNG)
 
-El arduino configurado como esclavo es el encargado de apagar y prender el LED, este tiene la capacidad de recibir información binaria mediante los protocolos de comunicación SPI e I2C, donde se decide el estado del LED según el valor leído. La información es generada por una raspberry pi configurada como maestro, la cual lee el estado de un pulsador y envía un valor binario al arduino por cada uno de los protocolos de comunicación según sea el valor del pulsador. Se realizaron ejemplos con cada uno de los protocolos de comunicación.
-
-PROYECTO ELABORADO CON I2C:
 
 CONEXIÓN:
 
