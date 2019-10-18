@@ -63,7 +63,6 @@ CODIGOS:
 RASPBERRY
 
 `from flask import Flask,render_template,request,g
-
 #def webpage():
 #    app = Flask(__name__)
 #    print("Hello world")
