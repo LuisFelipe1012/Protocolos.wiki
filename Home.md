@@ -4,6 +4,24 @@ FEDERICO GÓMEZ-FELIPE MARTÍNEZ
 
 Se debe desarrollar un sistema de doble arquitectura haciendo uso de una Raspberry pi y un Arduino para un sistema de monitorización de temperatura, los datos serán tomados desde el Arduino haciendo uso del sensor DS18B20, se enviarán a la raspberry pi por medio del protocolo I2C donde serán almacenados en una base de datos haciendo uso de SQLite y visualizados en una interfaz.
 
+OBJETIVOS
+
+▪ Afianzar los conceptos básicos asociados a Internet de las Cosas (IoT).
+▪ Familiarizarse con el manaje de gestores de bases de datos y servidores Web en sistemas embebidos.
+▪ Familiarizarse con una arquitectura de dos niveles compuesta por un controlador de bajo nivel y un
+sistema embebido para la monitorización de temperatura.
+▪ Desarrollar un controlador de dos niveles para la monitorización de temperatura utilizando la
+plataforma Raspberry Pi, un microcontrolador (Arduino), el sensor digital de temperatura DS18B20, una
+base de datos e interface Web local y remota.
+▪ Implementar un servidor central en la plataforma Raspberry Pi compuesto al menos por un servidor web
+y una base de datos (gestionada en SQLite).
+▪ Implementar un controlador de bajo para la lectura del sensor DS18B20 y transferencia de las
+mediciones al servidor central.
+▪ Proponer y codificar un programa para la adquisición, almacenamiento, procesamiento y visualización
+de los valores arrojados por el controlador de bajo utilizando scripts.
+▪ Presentar y sustentar la solución alcanzada.
+▪ Elaborar un informe del proyecto empleando el formato IEEE.
+
 MATERIALES:
 
 * 1 Raspberry Pi 3
